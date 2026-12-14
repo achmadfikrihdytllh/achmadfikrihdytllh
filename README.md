@@ -149,14 +149,20 @@ Like navigating the floors of Tartarus, I treat complex systems as puzzles that 
 
 ## 🇯🇵 For Japanese Recruiters / 日本の採用担当者様へ
 
-はじめまして。Achmad Fikri Hidayatullahと申します。
+<div align="center">
+
+<img src="https://media.giphy.com/media/wQfeyccgi7afcMhtSU/giphy.gif" width="55%" alt="Persona 3 Understood GIF" />
+
+はじめまして。Achmad Fikri Hidayatullahと申します。<br/>
 インドネシアのUniversitas Brawijayaで情報技術を学び、2026年10月からSNA Medikaで開発を担当しています。
 
-SNA Medikaでは、LaravelとJitsiを使ったオンライン採用システムを開発しました。
-2029年に日本で働くことを目標に、日本語能力試験N3の取得を目指して勉強しています。
+SNA Medikaでは、LaravelとJitsiを使ったオンライン採用システムを開発しました。<br/>
+2029年に日本で働くことを目標に、日本語能力試験N3の取得を目指して勉強しています。<br/>
 将来は日本のシステム開発に貢献したいと考えています。
 
 よろしくお願いいたします。
+
+</div>
 
 *   **Visa Target:** Engineer / Specialist in Humanities / International Services (技術・人文知識・国際業務)
 *   **Timeline:** Aiming to relocate to Japan in 2029
