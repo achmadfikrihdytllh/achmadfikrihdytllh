@@ -147,7 +147,7 @@ Like navigating the floors of Tartarus, I treat complex systems as puzzles that 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0a192f&height=40&section=header" width="100%" />
 
-##🎴 🇯🇵 For Japanese Recruiters / 日本の採用担当者様へ
+## 🎴 🇯🇵 For Japanese Recruiters / 日本の採用担当者様へ
 
 <div align="center">
 
