@@ -166,7 +166,7 @@ SNA Medikaでは、LaravelとJitsiを使ったオンライン採用システム�
 
 *   **Visa Target:** Engineer / Specialist in Humanities / International Services (技術・人文知識・国際業務)
 *   **Timeline:** Aiming to relocate to Japan in 2029
-*   **Japanese:** Currently studying for JLPT N3
+*   **Japanese:** Currently studying for JLPT N2
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0a192f&height=40&section=header" width="100%" />
 
